@@ -1,0 +1,17 @@
+# {{PROJECT}}
+
+## 入口
+
+本仓库采用 AI 协作研发规范。新会话先读本文件，再读 `docs/index.md`，然后只加载与当前任务相关的文档。
+
+## 必须遵守的约束
+
+- 方向锚点：`docs/architecture/system-baseline.md`、`docs/architecture/module-boundaries.md`。改动超出边界前先停下问人。
+- 非平凡变更先写计划：`docs/plans/`，五个要素缺一不可。
+- 完成由独立验收判定：`docs/audits/`。实现者的总结不作为完成证据。
+- 范围外的新想法进 `docs/backlog/`，不进本轮 diff。
+- 记录：`docs/logs/`、`docs/bugs/`、`docs/discussions/`；沉淀：`docs/skills/`。
+
+## 当前状态
+
+见 `docs/index.md`。
